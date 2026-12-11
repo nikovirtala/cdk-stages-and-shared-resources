@@ -34,7 +34,7 @@
     "@vitest/coverage-v8": "^5",
     "aws-cdk": "^2",
     "esbuild": "^0.28.2",
-    "projen": "^0.105.24",
+    "projen": "^0.105.32",
     "typescript": "6.0.3",
     "vitest": "^5"
   },
